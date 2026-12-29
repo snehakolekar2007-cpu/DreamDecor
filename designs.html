@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DecorDream | Interior Designs</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                Decor<span>Dream</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="categories.html">Categories</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="designs.html">Designs</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login / Register</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- PAGE HEADING -->
+    <section class="page-header">
+        <p class="eyebrow">DESIGN YOUR DREAM HOME</p>
+        <h1 id="categoryTitle">Explore Our Designs</h1>
+        <p id="categoryDescription">
+            Find beautiful inspiration for every corner of your home.
+        </p>
+    </section>
+
+
+    <!-- CATEGORY FILTER BUTTONS -->
+    <section class="container pt-5">
+
+        <div class="filter-buttons">
+
+            <button class="btn btn-filter active" data-filter="all">
+                All Designs
+            </button>
+
+            <button class="btn btn-filter" data-filter="living-room">
+                Living Room
+            </button>
+
+            <button class="btn btn-filter" data-filter="bedroom">
+                Bedroom
+            </button>
+
+            <button class="btn btn-filter" data-filter="kitchen">
+                Kitchen
+            </button>
+
+            <button class="btn btn-filter" data-filter="dining-room">
+                Dining Room
+            </button>
+
+            <button class="btn btn-filter" data-filter="modern-homes">
+                Modern Homes
+            </button>
+
+            <button class="btn btn-filter" data-filter="interior-decor">
+                Interior Decor
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- DESIGN CARDS -->
+    <section class="container section-padding">
+
+        <div class="row g-4" id="designContainer">
+
+            <!-- LIVING ROOM OPTIONS -->
+
+            <div class="col-md-6 col-lg-4 design-item" data-category="living-room">
+                <div class="design-card">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900"
+                        alt="Modern living room">
+
+                    <div class="design-info">
+                        <h4>Modern Living Room</h4>
+                        <p>Elegant furniture with warm colours and modern styling.</p>
+                        <button class="btn btn-sage view-design-btn w-100" data-title="Modern Living Room"
+                            data-style="Modern"
+                            data-description="A modern living room with elegant furniture, warm lighting and comfortable seating."
+                            data-image="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 design-item" data-category="living-room">
+                <div class="design-card">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900"
+                        alt="Luxury living room">
+
+                    <div class="design-info">
+                        <h4>Luxury Living Room</h4>
+                        <p>A sophisticated space with premium furniture and finishes.</p>
+                        <button class="btn btn-sage view-design-btn w-100" data-title="Luxury Living Room"
+                            data-style="Luxury"
+                            data-description="A luxurious living room featuring sophisticated furniture, elegant finishes and stylish decor."
+                            data-image="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 design-item" data-category="living-room">
+                <div class="design-card">
+                    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900"
+                        alt="Minimalist living room">
+
+                    <div class="design-info">
+                        <h4>Minimalist Living Room</h4>
+                        <p>Simple furniture and neutral colours for a peaceful atmosphere.</p>
+                        <button class="btn btn-sage view-design-btn w-100" data-title="Minimalist Living Room"
+                            data-style="Minimalist"
+                            data-description="A clean and minimal living room with neutral colours and simple furniture."
+                            data-image="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- BEDROOM OPTIONS -->
+
+            <div class="col-md-6 col-lg-4 design-item" data-category="bedroom">
+                <div class="design-card">
+                    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900" alt="Luxury bedroom">
+
+                    <div class="design-info">
+                        <h4>Luxury Bedroom</h4>
+                        <p>A beautiful bedroom with elegant furniture and soft colours.</p>
+                        <button class="btn btn-sage view-design-btn w-100" data-title="Luxury Bedroom"
+                            data-style="Luxury"
+                            data-description="A relaxing bedroom featuring elegant furniture, soft colours and stylish decor."
+                            data-image="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 design-item" data-category="bedroom">
+                <div class="design-card">
+                    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900" alt="Modern bedroom">
+
+                    <div class="design-info">
+                        <h4>Modern Bedroom</h4>
+                        <p>A contemporary bedroom with a comfortable and stylish look.</p>
+                        <button class="btn btn-sage view-design-btn w-100" data-title="Modern Bedroom"
+                            data-style="Modern"
+                            data-description="A contemporary bedroom with modern furniture and comfortable interiors."
+                            data-image="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 design-item" data-category="bedroom">
+                <div class="design-card">
+                    <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=900"
+                        alt="Minimalist bedroom">
+
+                    <div class="design-info">
+                        <h4>Minimalist Bedroom</h4>
+                        <p>Simple and beautiful bedroom interiors for everyday comfort.</p>
+                        <button class="btn btn-sage view-design-btn w-100" data-title="Minimalist Bedroom"
+                            data-style="Minimalist"
+                            data-description="A peaceful bedroom designed with simplicity, natural colours and minimal furniture."
+                            data-image="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=900">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- KITCHEN OPTIONS -->
+
+            <div class="col-md-6 col-lg-4 design-item" data-category="kitchen">
+                <div class="design-card">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900" alt="Modern kitchen">
+
+                    <div class="design-info">
+                        <h4>Modern Kitchen</h4>
+                        <p>A stylish and functional kitchen for everyday needs.</p>
+                        <button class="btn btn-sage view-design-btn w-100" data-title="Modern Kitchen"
+                            data-style="Modern"
+                            data-description="A functional modern kitchen with organised storage and elegant finishes."
+                            data-image="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 design-item" data-category="kitchen">
+                <div class="design-card">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=900" alt="Luxury kitchen">
+
+                    <div class="design-info">
+                        <h4>Luxury Kitchen</h4>
+                        <p>Premium kitchen interiors with beautiful finishes.</p>
+                        <button class="btn btn-sage view-design-btn w-100" data-title="Luxury Kitchen"
+                            data-style="Luxury"
+                            data-description="A premium kitchen featuring sophisticated finishes and stylish storage."
+                            data-image="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=900">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CONTEMPORARY HOME -->
+            <div class="col-md-6 col-lg-4 design-item" data-category="modern-homes">
+                <div class="design-card">
+                    <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=900"
+                        alt="Contemporary modern home exterior">
+
+                    <div class="design-info">
+                        <h4>Contemporary Home</h4>
+                        <p>Beautiful architecture with a contemporary design.</p>
+
+                        <button class="btn btn-sage view-design-btn w-100" data-title="Contemporary Home"
+                            data-style="Contemporary"
+                            data-description="A contemporary home with modern architecture and attractive exterior styling."
+                            data-image="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=900">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- DINING ROOM OPTIONS -->
+
+            <div class="col-md-6 col-lg-4 design-item" data-category="dining-room">
+                <div class="design-card">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900"
+                        alt="Elegant dining room">
+
+                    <div class="design-info">
+                        <h4>Elegant Dining Room</h4>
+                        <p>A beautiful dining area for memorable family meals.</p>
+                        <button class="btn btn-sage view-design-btn w-100" data-title="Elegant Dining Room"
+                            data-style="Elegant"
+                            data-description="An elegant dining space with comfortable seating and warm lighting."
+                            data-image="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 design-item" data-category="dining-room">
+                <div class="design-card">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=900"
+                        alt="Modern dining room">
+
+                    <div class="design-info">
+                        <h4>Modern Dining Room</h4>
+                        <p>Contemporary dining furniture with a clean finish.</p>
+                        <button class="btn btn-sage view-design-btn w-100" data-title="Modern Dining Room"
+                            data-style="Modern"
+                            data-description="A modern dining space with stylish furniture and a welcoming atmosphere."
+                            data-image="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=900">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 design-item" data-category="dining-room">
+                <div class="design-card">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900"
+                        alt="Minimal dining room">
+
+                    <div class="design-info">
+                        <h4>Minimal Dining Room</h4>
+                        <p>Simple and functional dining space for your family.</p>
+                        <button class="btn btn-sage view-design-btn w-100" data-title="Minimal Dining Room"
+                            data-style="Minimalist"
+                            data-description="A simple dining room with clean lines and comfortable seating."
+                            data-image="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+            
+
+
+            <!-- INTERIOR DECOR OPTIONS -->
+
+            <div class="col-md-6 col-lg-4 design-item" data-category="interior-decor">
+                <div class="design-card">
+                    <img src="https://images.unsplash.com/photo-1600210491369-e753d80a41f3?w=900" alt="Cozy home decor">
+
+                    <div class="design-info">
+                        <h4>Cozy Home Decor</h4>
+                        <p>Add warmth to your home with beautiful accessories.</p>
+                        <button class="btn btn-sage view-design-btn w-100" data-title="Cozy Home Decor"
+                            data-style="Cozy"
+                            data-description="A warm and welcoming interior with decorative accessories and soft lighting."
+                            data-image="https://images.unsplash.com/photo-1600210491369-e753d80a41f3?w=900">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 design-item" data-category="interior-decor">
+                <div class="design-card">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=900"
+                        alt="Elegant interior decor">
+
+                    <div class="design-info">
+                        <h4>Elegant Interior Decor</h4>
+                        <p>Beautiful decorative elements for a sophisticated home.</p>
+                        <button class="btn btn-sage view-design-btn w-100" data-title="Elegant Interior Decor"
+                            data-style="Elegant"
+                            data-description="Elegant accessories and interior details to enhance your living space."
+                            data-image="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=900">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 design-item" data-category="interior-decor">
+                <div class="design-card">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900"
+                        alt="Modern interior decor">
+
+                    <div class="design-info">
+                        <h4>Modern Interior Decor</h4>
+                        <p>Stylish decor ideas to make every corner attractive.</p>
+                        <button class="btn btn-sage view-design-btn w-100" data-title="Modern Interior Decor"
+                            data-style="Modern"
+                            data-description="Modern interior accessories and stylish decorative elements for your home."
+                            data-image="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- BACK TO CATEGORIES -->
+        <div class="text-center mt-5">
+            <a href="categories.html" class="btn btn-outline-main">
+                Back to Categories
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- DESIGN DETAILS MODAL -->
+    <div class="modal fade" id="designDetailsModal" tabindex="-1">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="detailTitle">
+                        Design Details
+                    </h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <img id="detailImage" src="" alt="Selected interior design" class="img-fluid rounded mb-3 w-100">
+
+                    <p>
+                        <strong>Interior Style:</strong>
+                        <span id="detailStyle"></span>
+                    </p>
+
+                    <p id="detailDescription"></p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container text-center">
+
+            <a class="navbar-brand" href="index.html">
+                Decor<span>Dream</span>
+            </a>
+
+            <p>Inspiring beautiful spaces, one idea at a time.</p>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="categories.html">Categories</a>
+                <a href="designs.html">Designs</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <p class="copyright">
+                © <span class="current-year"></span>
+                DecorDream. All rights reserved.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- CATEGORY FILTER AND MODAL SCRIPT -->
+    <script>
+
+        const designItems = document.querySelectorAll(".design-item");
+        const filterButtons = document.querySelectorAll(".btn-filter");
+
+        const categoryTitle = document.getElementById("categoryTitle");
+        const categoryDescription = document.getElementById("categoryDescription");
+
+        const categoryNames = {
+            "all": "Explore Our Designs",
+            "living-room": "Living Room Designs",
+            "bedroom": "Bedroom Designs",
+            "kitchen": "Kitchen Designs",
+            "dining-room": "Dining Room Designs",
+            "modern-homes": "Modern Home Designs",
+            "interior-decor": "Interior Decor Designs"
+        };
+
+        const categoryDescriptions = {
+            "all": "Find beautiful inspiration for every corner of your home.",
+            "living-room": "Explore beautiful living room styles and furniture ideas.",
+            "bedroom": "Discover peaceful and elegant bedroom designs.",
+            "kitchen": "Find modern and functional kitchen inspiration.",
+            "dining-room": "Explore beautiful dining spaces for your family.",
+            "modern-homes": "Discover attractive modern home interiors.",
+            "interior-decor": "Find creative ideas to decorate your home."
+        };
+
+        function filterDesigns(category) {
+
+            designItems.forEach(item => {
+
+                if (category === "all" ||
+                    item.dataset.category === category) {
+
+                    item.style.display = "";
+
+                } else {
+
+                    item.style.display = "none";
+
+                }
+
+            });
+
+            categoryTitle.textContent = categoryNames[category] || categoryNames.all;
+
+            categoryDescription.textContent =
+                categoryDescriptions[category] || categoryDescriptions.all;
+
+            filterButtons.forEach(button => {
+
+                button.classList.toggle(
+                    "active",
+                    button.dataset.filter === category
+                );
+
+            });
+
+            // Update URL hash
+            if (category === "all") {
+                history.replaceState(null, "", "designs.html");
+            } else {
+                history.replaceState(null, "", "#" + category);
+            }
+
+        }
+
+
+        // Filter button events
+        filterButtons.forEach(button => {
+
+            button.addEventListener("click", function () {
+
+                filterDesigns(this.dataset.filter);
+
+            });
+
+        });
+
+
+        // Read category selected from Categories page
+        const selectedCategory = window.location.hash.substring(1);
+
+        if (categoryNames[selectedCategory]) {
+
+            filterDesigns(selectedCategory);
+
+        } else {
+
+            filterDesigns("all");
+
+        }
+
+
+        // Design details modal
+        document.querySelectorAll(".view-design-btn").forEach(button => {
+
+            button.addEventListener("click", function () {
+
+                document.getElementById("detailTitle").textContent =
+                    this.dataset.title;
+
+                document.getElementById("detailStyle").textContent =
+                    this.dataset.style;
+
+                document.getElementById("detailDescription").textContent =
+                    this.dataset.description;
+
+                document.getElementById("detailImage").src =
+                    this.dataset.image;
+
+                const modal = new bootstrap.Modal(
+                    document.getElementById("designDetailsModal")
+                );
+
+                modal.show();
+
+            });
+
+        });
+
+
+
+        document.querySelector(".current-year").textContent =
+            new Date().getFullYear();
+
+    </script>
+
+</body>
+
+</html>
